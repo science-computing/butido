@@ -80,7 +80,7 @@ typed-builder = "0.23"
 unindent = "0.2"
 url = { version = "2", features = ["serde"] }
 uuid = { version = "1", features = ["serde", "v4"] }
-walkdir = "2"
+walkdir = "3"
 which = "8"
 xdg = "3"
 
